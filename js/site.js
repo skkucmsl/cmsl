@@ -170,6 +170,18 @@
   if (page === "publication") {
     let type = "journal", q = "";
     const draw = () => {
+      if (type === "award") {
+        const A = (window.AWARDS || []).filter(a => !q || JSON.stringify(a).toLowerCase().includes(q));
+        $("#pub-count").textContent = (window.AWARDS || []).length + " items";
+        const ys = [...new Set(A.map(a => a.date.slice(0, 4)))];
+        $("#pubs").innerHTML = A.length ? ys.map(y => `<h3 class="yr-h">${y}</h3><ol class="pubs awards">${A.filter(a => a.date.startsWith(y)).map(a => `
+          <li><span class="aw-name">🏆 ${esc(a.award)}</span>
+          <span class="ttl">${esc(a.title)}</span>
+          <div class="au"><b>${esc(a.who)}</b></div>
+          <div><span class="ven">${esc(a.conf)}</span> · ${esc(a.date)}</div></li>`).join("")}</ol>`).join("")
+          : `<p style="color:var(--muted)">No entries yet.</p>`;
+        return;
+      }
       $("#pub-count").textContent = window.PUBS.filter(p => p.type === type).length + " items";
       const list = window.PUBS.filter(p => p.type === type && (!q || JSON.stringify(p).toLowerCase().includes(q)))
         .sort((a, b) => b.year - a.year);

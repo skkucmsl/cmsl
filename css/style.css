@@ -448,3 +448,4 @@ a.at{text-decoration:none}a.at:hover{filter:brightness(1.07)}
 .pi h2 a.pi-link:hover{color:var(--teal-500);text-decoration-color:currentColor}
 .pi-scopus{margin:8px 0 0;font-size:14px;font-weight:700}
 #news .news-item>div>img,#news .news-item>div>a>img{width:auto;max-width:min(100%,560px)!important;max-height:620px}
+.awards .aw-name{display:block;font-size:13.5px;font-weight:800;color:var(--teal-500);margin-bottom:2px}
