@@ -520,6 +520,9 @@ window.PUBS = [
 /* ---------- Event & News ---------- */
 // NEWS fields: date, cat ("Event" | "News"), title, body, img (optional), link + source (optional: original article)
 window.NEWS = [
+  { date:"2026.11", cat:"Award", title:"Huiying Jin Receives Best Paper Award (Gold) at Smart & Soft 2026",
+    body:"Ph.D. candidate Huiying Jin received the Best Paper Award – Gold at Smart & Soft 2026 (SMN2026) for the paper \"Digital Light Processing 3D Printing of Porous Metamaterials for Absorption-Dominant Electromagnetic Interference Shielding.\" The award was presented by Prof. Il-Kwon Oh, Chair of Smart & Soft 2026.",
+    img:"assets/img/news/2026-11-jin-best-paper.jpg" },
   { date:"2026.11", cat:"Event", title:"Prof. Srikanth Pilla Concludes 2026 Speaking Schedule in South Korea",
     body:"Prof. Srikanth Pilla (Director, UD Center for Composite Materials) gave a Distinguished Foreign Scholar Seminar at SKKU on Nov. 19, 2026 and met Prof. Jonghwan Suhr and the CMSL team to discuss joint research and student/researcher exchange. Photo: Smart & Soft 2026, Jeju.",
     img:"assets/img/news/2026-11-pilla-skku.jpg",
