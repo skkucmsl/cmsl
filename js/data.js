@@ -169,10 +169,16 @@ window.MEMBERS = [
   {"name": "Hyun-seung Kang", "group": "Student", "role": "M.S. Candidate", "email": "kanghs0918@gmail.com", "photo": "assets/img/people/hyun-seung-kang.jpg"},
   {"name": "Minjae Jung", "group": "Student", "role": "M.S. Candidate", "email": "ewminjae@naver.com", "photo": "assets/img/people/minjae-jung.jpg"},
   {"name": "Yujin Park", "group": "Student", "role": "M.S. Candidate", "email": "pyj01823@naver.com", "photo": "assets/img/people/yujing-park.jpg"},
-  {"name": "Byoungcheol Song", "group": "Part-time Student", "role": "Ph.D. Candidate", "org": "Nexen Tire · Principal Researcher"},
+  {"name": "Ki-up Seo", "group": "Part-time Student", "role": "M.S. Candidate", "org": "SG 생활안전 Technology Research Institute · Manager"},
+  {"name": "Mingu Lee", "group": "Part-time Student", "role": "M.S. Candidate (on leave)", "org": "Hyundai Mobis · Researcher"},
   {"name": "Baekhwan Kim", "group": "Part-time Student", "role": "Ph.D. Candidate", "org": "Nexen Tire · Senior Researcher"},
-  {"name": "Beomjun Woo", "group": "Part-time Student", "role": "M.S. Candidate", "org": "Samsung SDI"},
-  {"name": "Jiyoung Jang", "group": "Part-time Student", "role": "M.S. Candidate", "org": "Agency for Defense Development (ADD) · Researcher"},
+  {"name": "Gyunghoon Shin", "group": "Part-time Student", "role": "M.S. Candidate", "org": "Hyundai Motor Company · Research Engineer"},
+  {"name": "Byoungcheol Song", "group": "Part-time Student", "role": "Ph.D. Candidate", "org": "Nexen Tire · Principal Researcher"},
+  {"name": "Jin Young Jeong", "group": "Part-time Student", "role": "Ph.D. Candidate", "org": "Korea Institute of Science and Technology (KIST)"},
+  {"name": "Youjin Lee", "group": "Part-time Student", "role": "M.S. Candidate"},
+  {"name": "Hodong Kim", "group": "Part-time Student", "role": "Integrated M.S.–Ph.D. Candidate", "org": "Hyundai Motor Company · Senior Research Engineer"},
+  {"name": "Jiyoung Jang", "group": "Part-time Student", "role": "M.S. Candidate", "org": "Defense Agency for Technology and Quality (DTaQ) · Researcher"},
+  {"name": "Beomjun Woo", "group": "Part-time Student", "role": "M.S. Candidate"},
   {"name": "Eunyoung Oh", "group": "Staff", "role": "3D Printing Hive Center", "email": "ey0208@skku.edu", "photo": "assets/img/people/eunyoung-oh.jpg", "phone": "031-299-4067"},
   {"name": "Jin Kyung Kim", "group": "Staff", "role": "Administrative Assistant", "email": "jing15@skku.edu", "photo": "assets/img/people/jinkyung-kim.jpg", "phone": "031-299-4143"}
 ];
@@ -188,7 +194,7 @@ window.COLLABORATORS = [
 /* Alumni: newest first. year: graduation/leaving year (null = no year) */
 window.ALUMNI = [
   {"name": "Baekhwan Kim", "year": 2027, "desc": "Ph.D. (expected Feb. 2027), currently works for Nexen Tire as a Senior Researcher"},
-  {"name": "Jiyoung Jang", "year": 2027, "desc": "M.S. (expected Feb. 2027), currently works for the Agency for Defense Development (ADD) as a Researcher"},
+  {"name": "Jiyoung Jang", "year": 2027, "desc": "M.S. (expected Feb. 2027), currently works for the Defense Agency for Technology and Quality (DTaQ) as a Researcher"},
   {"name": "Minhwan Hwang", "year": 2026, "desc": "M.S. graduate, currently works for Hyundai EP"},
   {"name": "Quan Yuan", "year": 2026, "desc": "Ph.D. graduate, currently works for Inner Mongolia First Machinery Group Co., Ltd."},
   {"name": "Yali Zhang", "year": 2026, "desc": "Post-doc"},
