@@ -774,7 +774,7 @@ window.AWARDS = [
   {"date": "2017.11.24", "award": "Outstanding Paper Award (우수논문상)", "conf": "Korean Society for Composite Materials (KSCM) 2017 Fall Conference", "title": "Cross-linked Graphene Oxide Based Aerogels with Novel Elastic-selectivity and High Durability for Wastewater Purification", "who": "Yan Sun"},
   {"date": "2017.04.14", "award": "Best Paper Award (최우수논문상)", "conf": "Korean Society for Composite Materials (KSCM) 2017 Spring Conference", "title": "샌드위치 복합재 활용을 위한 Cork Agglomerate의 점탄성 마스터커브 구현 연구", "who": "Bumyong Yoon"},
   {"date": "2015.10.30", "award": "Outstanding Paper Award (우수논문상)", "conf": "Korean Society for Composite Materials (KSCM) 2015 Fall Conference", "title": "방열성능 향상을 위하여 상변화물질을 이용한 고분자복합재료의 연구", "who": "Jun Hyuk Kwon"},
-  {"date": "2014", "award": "Multidisciplinary University Research Initiative (MURI) Award, $2,000,000 Research Grant", "conf": "US Air Force Office of Scientific Research (AFOSR)", "title": "", "who": "Jonghwan Suhr"},
+  {"date": "2011", "award": "Multidisciplinary University Research Initiative (MURI) Award, $2,000,000 Research Grant", "conf": "US Air Force Office of Scientific Research (AFOSR)", "title": "", "who": "Jonghwan Suhr"},
   {"date": "2009", "award": "Faculty Early Career Development (CAREER) Award, $500,000 Research Grant", "conf": "US National Science Foundation (NSF)", "title": "", "who": "Jonghwan Suhr"},
 ];
 
