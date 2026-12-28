@@ -176,9 +176,9 @@
         const ys = [...new Set(A.map(a => a.date.slice(0, 4)))];
         $("#pubs").innerHTML = A.length ? ys.map(y => `<h3 class="yr-h">${y}</h3><ol class="pubs awards">${A.filter(a => a.date.startsWith(y)).map(a => `
           <li><span class="aw-name">🏆 ${esc(a.award)}</span>
-          <span class="ttl">${esc(a.title)}</span>
+          ${a.title ? `<span class="ttl">${esc(a.title)}</span>` : ""}
           <div class="au"><b>${esc(a.who)}</b></div>
-          <div><span class="ven">${esc(a.conf)}</span> · ${esc(a.date)}</div></li>`).join("")}</ol>`).join("")
+          <div>${a.conf ? `<span class="ven">${esc(a.conf)}</span> · ` : ""}${esc(a.date)}</div></li>`).join("")}</ol>`).join("")
           : `<p style="color:var(--muted)">No entries yet.</p>`;
         return;
       }
@@ -192,7 +192,7 @@
       const hl = a => { const au = a.split(", "); let k = lab.has(nk(au[0])) ? 0 : (au[1] && lab.has(nk(au[1])) ? 1 : -1); if (k < 0) k = au.findIndex(x => /suhr$/.test(nk(x))); return au.map((x, i) => i === k ? `<b>${esc(x)}</b>` : esc(x)).join(", "); };
       $("#pubs").innerHTML = list.length ? years.map(y => `<h3 class="yr-h">${y}</h3><ol class="pubs">${list.filter(p => p.year === y).map(p => `
         <li>${p.doi ? `<a class="ttl" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : `<span class="ttl">${esc(p.title)}</span>`}
-        <div class="au">${hl(p.authors)}</div>
+        ${p.authors ? `<div class="au">${hl(p.authors)}</div>` : ""}
         <div><span class="ven">${esc(p.venue)}</span>${p.vol ? ", " + esc(p.vol) : ""}${p.year ? " (" + p.year + ")" : ""}
         ${p.doi ? ` · <a class="doi" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}</div></li>`).join("")}</ol>`).join("")
         : `<p style="color:var(--muted)">No entries yet.</p>`;
