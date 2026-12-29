@@ -180,7 +180,7 @@ window.MEMBERS = [
   {"name": "Jiyoung Jang", "group": "Part-time Student", "role": "M.S. Candidate", "org": "Defense Agency for Technology and Quality (DTaQ) · Researcher"},
   {"name": "Beomjun Woo", "group": "Part-time Student", "role": "M.S. Candidate"},
   {"name": "Eunyoung Oh", "group": "Staff", "role": "3D Printing Hive Center", "email": "ey0208@skku.edu", "photo": "assets/img/people/eunyoung-oh.jpg", "phone": "031-299-4067"},
-  {"name": "Jin Kyung Kim", "group": "Staff", "role": "Administrative Assistant", "email": "jing15@skku.edu", "photo": "assets/img/people/jinkyung-kim.jpg", "phone": "031-299-4143"}
+  {"name": "Jin Kyung Kim", "group": "Staff", "role": "Administrative Assistant", "email": "jin915@skku.edu", "photo": "assets/img/people/jinkyung-kim.jpg", "phone": "031-299-4143"}
 ];
 /* Shown as a card at the end of Students */
 
