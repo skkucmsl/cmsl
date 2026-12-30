@@ -59,7 +59,7 @@ window.APPS = [
     {team: "green", text: "Lightweight, flame-retardant airframe composites"},
     {team: "battery", text: "Refuelable aluminum-air battery for long flight"},
     {team: "am", text: "Lattice brackets & lightweight metal structures"}]},
-  {id: "robot", name: "Soft Robotics", sub: "Soft materials · Actuators · Grippers", img: "assets/img/apps/robot.jpg",
+  {id: "robot", name: "Robotics & Soft Materials", sub: "Soft robots · Actuators · Grippers · Wearables", img: "assets/img/apps/robot.jpg",
    items: [
     {team: "bsr", text: "Elastomer friction & wear for soft grippers and skins"},
     {team: "green", text: "Bio-based soft polymers & compliant composites"},
