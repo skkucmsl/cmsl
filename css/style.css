@@ -423,17 +423,17 @@ a.at{text-decoration:none}a.at:hover{filter:brightness(1.07)}
 .news-item .nthumb:hover img{transform:scale(1.05)}
 @media (max-width:600px){.news-item .nthumb{width:140px;margin-bottom:6px}}
 /* Global collaborators */
-.gc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+.gc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1200px;margin:0 auto}
 .gc{display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 22px 22px}
 .gc-logo{height:64px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
 .gc-logo img{max-height:56px;max-width:170px;object-fit:contain}
-.gc h3{margin:0 0 8px;font-size:18px}
+.gc h3{margin:0 0 8px;font-size:17px}
 .gc h3 a{color:var(--teal-900);text-decoration:underline;text-decoration-color:rgba(29,75,89,.3);text-underline-offset:4px}
 .gc h3 a:hover{color:var(--teal-500);text-decoration-color:currentColor}
 .gc h3 a span{font-size:14px;color:var(--teal-500)}
 .gc-t{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.45}
 .gc-i{margin:6px 0 0;font-size:13.5px;font-weight:700;color:var(--teal-500)}
-@media (max-width:900px){.gc-grid{grid-template-columns:1fr;max-width:420px}}
+@media (max-width:1100px){.gc-grid{grid-template-columns:repeat(2,1fr);max-width:760px}}@media (max-width:640px){.gc-grid{grid-template-columns:1fr;max-width:420px}}
 
 /* collaborations map: full map with institution cards on desktop, simple map + grouped list on phones */
 .map-mobile{display:none}

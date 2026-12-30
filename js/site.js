@@ -210,7 +210,7 @@
     $("#collab-people").innerHTML = window.COLLABORATORS.map(c => `
       <div class="gc card">
         <div class="gc-logo"><img src="assets/img/logos/${c.logo}.png" alt="${esc(c.inst)}"></div>
-        <h3><a href="${c.link}" target="_blank" rel="noopener">${esc(c.name)} <span aria-hidden="true">↗</span></a></h3>
+        <h3><a href="${c.link}" target="_blank" rel="noopener">${esc(c.name)}&nbsp;<span aria-hidden="true">↗</span></a></h3>
         <p class="gc-t">${esc(c.title)}</p><p class="gc-i">${esc(c.inst)}</p></div>`).join("");
   }
 
