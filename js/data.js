@@ -53,20 +53,22 @@ window.APPS = [
     {team: "green", text: "Eco-friendly interior parts, heated seats"},
     {team: "battery", text: "Crash-safe, lightweight battery packs"},
     {team: "am", text: "3D-printed body & chassis parts"}]},
-  {id: "uam", name: "Urban Air Mobility", sub: "UAM · Drones", img: "assets/img/apps/uam.jpg",
+  {id: "uam", name: "Drones & Urban Air Mobility", sub: "Drones · UAM · eVTOL", img: "assets/img/apps/uam.jpg",
    items: [
-    {team: "green", text: "Lightweight, flame-retardant cabin composites"},
-    {team: "battery", text: "Refuelable aluminum-air battery for long range"},
+    {team: "bsr", text: "Vibration-damping, low-noise mounts"},
+    {team: "green", text: "Lightweight, flame-retardant airframe composites"},
+    {team: "battery", text: "Refuelable aluminum-air battery for long flight"},
     {team: "am", text: "Lattice brackets & lightweight metal structures"}]},
-  {id: "robot", name: "Robotics", sub: "Humanoid · Industrial", img: "assets/img/apps/robot.jpg",
+  {id: "robot", name: "Soft Robotics", sub: "Soft materials · Actuators · Grippers", img: "assets/img/apps/robot.jpg",
    items: [
-    {team: "bsr", text: "Low-friction, quiet seals & grippers for joints"},
-    {team: "am", text: "Topology-optimized, 3D-printed links & lattices"}]},
-  {id: "dc", name: "Data Centers", sub: "AI infrastructure", img: "assets/img/apps/dc.jpg",
+    {team: "bsr", text: "Elastomer friction & wear for soft grippers and skins"},
+    {team: "green", text: "Bio-based soft polymers & compliant composites"},
+    {team: "am", text: "3D-printed soft lattices & metamaterials"}]},
+  {id: "dc", name: "Renewable Power (RE100)", sub: "Wind · Solar · Green hydrogen", img: "assets/img/apps/dc.jpg",
    items: [
-    {team: "green", text: "Flame-retardant & EMI-shielding enclosures"},
-    {team: "battery", text: "Safe backup energy storage (ESS)"},
-    {team: "am", text: "3D-printed gyroid heat sinks & cold plates"}]}
+    {team: "green", text: "Recyclable natural-fiber composites for wind blades"},
+    {team: "battery", text: "Aluminum-air & zinc-ion energy storage"},
+    {team: "am", text: "High-entropy alloy electrodes for seawater electrolysis"}]}
 ];
 
 window.THEMES = [
