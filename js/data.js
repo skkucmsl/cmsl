@@ -191,7 +191,7 @@ window.COLLABORATORS = [
   {"name": "Prof. Srikanth Pilla", "title": "Director, UD Center for Composite Materials (UD-CCM); Associate Dean for Research, College of Engineering", "inst": "University of Delaware, USA", "logo": "ud", "link": "https://ccm.udel.edu/"},
   {"name": "Prof. Pulickel M. Ajayan", "title": "Professor, Materials Science and NanoEngineering", "inst": "Rice University, USA", "logo": "rice", "link": "https://ajayan.rice.edu/"},
   {"name": "Prof. Véronique Michaud", "title": "Head, Laboratory for Processing of Advanced Composites (LPAC)", "inst": "EPFL, Switzerland", "logo": "epfl", "link": "https://www.epfl.ch/labs/lpac/"},
-  {"name": "Prof. Yongjian Fang", "title": "Associate Professor; CMSL Ph.D. alumnus (2024)", "inst": "Central South University, China", "logo": "csu-wide", "link": "https://faculty.csu.edu.cn/fangyongjian/en/jsxx/217301/jsxx/jsxx.htm"}
+  {"name": "Prof. Yongjian Fang", "title": "Associate Professor, School of Materials Science and Engineering & Powder Metallurgy Research Institute (PMRI); CMSL Ph.D. alumnus (2024)", "inst": "Central South University, China", "logo": "csu-wide", "link": "https://faculty.csu.edu.cn/fangyongjian/en/jsxx/217301/jsxx/jsxx.htm"}
 ];
 
 /* Alumni: newest first. year: graduation/leaving year (null = no year) */
