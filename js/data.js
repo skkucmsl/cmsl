@@ -59,12 +59,12 @@ window.APPS = [
     {team: "green", text: "Lightweight, flame-retardant airframe composites"},
     {team: "battery", text: "Refuelable aluminum-air battery for long flight"},
     {team: "am", text: "Lattice brackets & lightweight metal structures"}]},
-  {id: "robot", name: "Robotics & Soft Materials", sub: "Soft robots · Actuators · Grippers · Wearables", img: "assets/img/apps/robot.jpg",
+  {id: "robot", name: "Soft Robot Materials", sub: "Soft robots · Actuators · Grippers · Wearables", img: "assets/img/apps/robot.jpg",
    items: [
     {team: "bsr", text: "Elastomer friction & wear for soft grippers and skins"},
     {team: "green", text: "Bio-based soft polymers & compliant composites"},
     {team: "am", text: "3D-printed soft lattices & metamaterials"}]},
-  {id: "dc", name: "Power & Energy Storage (RE100)", sub: "Semiconductor clusters · ESS", img: "assets/img/apps/dc.jpg",
+  {id: "dc", name: "Next Generation Energy Storage", sub: "Semiconductor clusters · ESS", img: "assets/img/apps/dc.jpg",
    items: [
     {team: "green", text: "Flame-retardant composites for safe ESS enclosures"},
     {team: "battery", text: "Aluminum-air & zinc-ion energy storage"},
