@@ -64,9 +64,9 @@ window.APPS = [
     {team: "bsr", text: "Elastomer friction & wear for soft grippers and skins"},
     {team: "green", text: "Bio-based soft polymers & compliant composites"},
     {team: "am", text: "3D-printed soft lattices & metamaterials"}]},
-  {id: "dc", name: "Renewable Power (RE100)", sub: "Semiconductor clusters · Wind · Solar · Green hydrogen", img: "assets/img/apps/dc.jpg",
+  {id: "dc", name: "Power & Energy Storage (RE100)", sub: "Semiconductor clusters · ESS · Green hydrogen", img: "assets/img/apps/dc.jpg",
    items: [
-    {team: "green", text: "Recyclable natural-fiber composites for wind blades"},
+    {team: "green", text: "Flame-retardant composites for safe ESS enclosures"},
     {team: "battery", text: "Aluminum-air & zinc-ion energy storage"},
     {team: "am", text: "High-entropy alloy electrodes for seawater electrolysis"}]}
 ];
