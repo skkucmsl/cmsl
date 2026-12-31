@@ -7,6 +7,10 @@
 index.html         Home (Future Mobility 대표 그림 → 4개 팀, Applications 카드, Event & News)
 people.html        People (Professor / Members / Part-time / Staff / Alumni)
 research.html      Research (4개 팀 + 연구 테마)
+facilities.html    Facilities (실험실 3D 배치 뷰어 + 방별 주요 장비)
+facilities/lab3d.html
+                   실험실 3D 뷰어 (파일 하나로 오프라인 작동, Safety 버튼으로 안전 정보 표시,
+                   ?embed 로 열면 Edit 버튼 숨김. 배치 수정은 Edit → Download HTML 후 이 파일 교체)
 publication.html   Publication (Journal / Conference / Award, 검색 기능)
 network.html       Global Network (Global Collaborators, 공동연구 지도, 동문 지도)
 news.html          Event & News (News / Event / Award 필터)
@@ -14,7 +18,7 @@ css/style.css      전체 스타일
 js/site.js         페이지 화면 그리기 (body의 data-page 값으로 페이지 구분)
 js/data.js         ← 모든 콘텐츠는 이 파일 하나에서 수정
                    (SITE, TEAMS, APPS, THEMES, PI, MEMBERS, ALUMNI,
-                    COLLABORATORS, PUBS, AWARDS, NEWS)
+                    COLLABORATORS, PUBS, AWARDS, FACILITIES, NEWS)
 
 assets/img/
   cmsl-logo.png          연구실 로고

@@ -7,7 +7,7 @@
   const $ = sel => document.querySelector(sel);
 
   /* ---------- header / footer ---------- */
-  const tabs = [["home", "Home", "index.html"], ["people", "People", "people.html"], ["research", "Research", "research.html"],
+  const tabs = [["home", "Home", "index.html"], ["people", "People", "people.html"], ["research", "Research", "research.html"], ["facilities", "Facilities", "facilities.html"],
     ["publication", "Publication", "publication.html"], ["network", "Global Network", "network.html"], ["news", "Event & News", "news.html"]];
   $("#site-header").outerHTML = `
   <header class="site-header"><div class="wrap">
@@ -164,6 +164,19 @@
           <ul class="dots">${th.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
           <div class="refs">📄 ${esc(th.refs)}</div></div></div>`;
     }).join("");
+  }
+
+  /* ---------- FACILITIES: 3D viewer + room cards ---------- */
+  if (page === "facilities" && window.FACILITIES) {
+    const F = window.FACILITIES, fr = $("#fac-frame"), full = $("#fac-full");
+    const pick = id => {
+      fr.src = "facilities/lab3d.html?embed#" + id; full.href = fr.src;
+    };
+    $("#fac-rooms").innerHTML = F.map(f => `
+      <div class="card fac-card"><div class="body"><span class="fac-no">${esc(f.room)}</span><h3>${esc(f.name)}</h3>
+      <ul class="dots">${f.equip.map(e => `<li>${esc(e)}</li>`).join("")}</ul>
+      <button class="chip" data-fac="${f.id}">View in 3D ↑</button></div></div>`).join("");
+    document.querySelectorAll("[data-fac]").forEach(b => b.onclick = () => { pick(b.dataset.fac); if (b.closest(".fac-card")) $(".fac-view").scrollIntoView({ behavior: "smooth", block: "center" }); });
   }
 
   /* ---------- PUBLICATION ---------- */

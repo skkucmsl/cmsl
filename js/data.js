@@ -787,6 +787,16 @@ window.AWARDS = [
   {"date": "2009", "award": "Faculty Early Career Development (CAREER) Award, $500,000 Research Grant", "conf": "US National Science Foundation (NSF)", "title": "", "who": "Jonghwan Suhr"},
 ];
 
+/* Facilities: 3D viewer rooms (facilities/lab3d.html#<id>) */
+window.FACILITIES = [
+  {id: "r85592", room: "Room 85592", name: "Mechanical Testing & Metal Additive Manufacturing Lab",
+   equip: ["Metal 3D printer (PBF, SLM 280)", "Instron ElectroPuls E3000", "UTMs for metals and rubber (SALT)", "Hot press (Carver)", "Mini injection molder", "Wire EDM cutter", "Furnace (LAB HOUSE)", "Cutter & polisher"]},
+  {id: "r36623", room: "Room 36623", name: "Materials Analysis & Polymer 3D Printing Lab",
+   equip: ["SEM & sputter coater", "TGA · DSC · DMA (TA Discovery)", "FTIR", "Friction tester", "Temperature chamber", "Impedance analyzer", "FDM (Ultimaker S5) & DLP (Carima) printers", "Shear mixer & centrifuge"]},
+  {id: "r36625", room: "Room 36625", name: "Chemical Synthesis & Battery Lab",
+   equip: ["Fume hoods (×2)", "Vacuum & convection ovens", "Freeze dryer", "Rotary evaporator", "Homogenizer & tip sonicator", "Melt flow indexer (MFI)", "Foam mixer", "Battery test system (BioLogic SP-150e)"]}
+];
+
 window.NEWS = [
   { date:"2026.11", cat:"Award", title:"Huiying Jin Receives Best Paper Award (Gold) at Smart & Soft 2026",
     body:"Ph.D. candidate Huiying Jin received the Best Paper Award – Gold at Smart & Soft 2026 (SMN2026) for the paper \"Digital Light Processing 3D Printing of Porous Metamaterials for Absorption-Dominant Electromagnetic Interference Shielding.\" The award was presented by Prof. Il-Kwon Oh, Chair of Smart & Soft 2026.",

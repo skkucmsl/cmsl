@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Facilities | CMSL, SKKU</title>
+<link rel="icon" href="assets/img/cmsl-logo.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="facilities">
+<div id="site-header"></div>
+<section class="page-head"><div class="wrap"><h1>Facilities</h1><p>Lab rooms, key equipment and safety information in 3D</p></div></section>
+<section class="block"><div class="wrap">
+<div class="fac-bar"><span class="fac-hint">Choose a room in the viewer, or use the room cards below.</span><a class="fac-full" id="fac-full" href="facilities/lab3d.html?embed" target="_blank" rel="noopener">Open full screen ↗</a></div>
+<div class="fac-view"><iframe id="fac-frame" title="3D lab layout" src="facilities/lab3d.html?embed#r85592" loading="lazy"></iframe></div>
+<p class="fac-tip">Drag to rotate, scroll to zoom. Press <b>Safety</b> in the viewer to see exits, gas, chemicals, electrical and hot-surface hazards. Layout and sizes are approximate.</p>
+<div class="fac-rooms" id="fac-rooms"></div>
+</div></section>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
