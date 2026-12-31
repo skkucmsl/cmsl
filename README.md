@@ -4,15 +4,33 @@
 
 ## 구조
 ```
-index.html        Home (대표 이미지: Future Mobility → 4개 팀, 흰 배경)
-assets/img/future-mobility.jpg  가운데 미래 모빌리티 사진 (같은 이름으로 교체하면 바로 반영)
-people.html       People (Professor / Members / Alumni)
-research.html     Research (4개 팀 + 5개 연구 테마)
-publication.html  Publication (Journal / Conference, 제목→DOI 링크, 검색 기능)
-news.html         Event & News
-js/data.js        ← 모든 콘텐츠는 이 파일 하나에서 수정
-assets/img/       로고·사진·연구 그림 (PPT에서 추출)
-assets/img/cmsl-hero-future-mobility.png  대표 이미지 단독 PNG (3200px)
+index.html         Home (Future Mobility 대표 그림 → 4개 팀, Applications 카드, Event & News)
+people.html        People (Professor / Members / Part-time / Staff / Alumni)
+research.html      Research (4개 팀 + 연구 테마)
+publication.html   Publication (Journal / Conference / Award, 검색 기능)
+network.html       Global Network (Global Collaborators, 공동연구 지도, 동문 지도)
+news.html          Event & News (News / Event / Award 필터)
+css/style.css      전체 스타일
+js/site.js         페이지 화면 그리기 (body의 data-page 값으로 페이지 구분)
+js/data.js         ← 모든 콘텐츠는 이 파일 하나에서 수정
+                   (SITE, TEAMS, APPS, THEMES, PI, MEMBERS, ALUMNI,
+                    COLLABORATORS, PUBS, AWARDS, NEWS)
+
+assets/img/
+  cmsl-logo.png          연구실 로고
+  future-mobility.jpg    Home 가운데 미래 모빌리티 사진 (같은 이름으로 교체하면 바로 반영)
+  prof-suhr.jpg          교수님 사진
+  apps/                  Home Applications 카드 사진 (ev, uam, robot, dc)
+  research/              팀·연구 그림
+  people/                구성원 사진
+  logos/                 기관 로고 (<key>.png, Global Network 카드·지도에서 사용)
+  news/                  뉴스 사진
+
+tools/maps/        Global Network 지도 생성기 (gen.mjs → network.html의 지도 부분을 다시 만듦)
+tools/pubs/        논문 자동 업데이트 스크립트 (update.py, 이미 확인한 논문 목록 seen.json)
+.github/workflows/update-publications.yml
+                   매주 월요일 09:00(KST) OpenAlex에서 교수님 새 논문을 찾아 PUBS에 추가
+CNAME              사용자 도메인 (cmslab.skku.edu)
 ```
 
 ## 콘텐츠 옮기기 (TODO)
